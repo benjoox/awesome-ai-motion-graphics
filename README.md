@@ -89,6 +89,7 @@ The [course reference inventory](showcase/movez-course-references.md) links to e
 
 - [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — Starter kit for hand-painted cartoon animation with p5.js, p5.brush, character assets, and an animation guide.
 - [Shipvideo](https://github.com/diggerhq/shipvideo) — Create a launch video from a URL or prompt using agent-written HTML and a render workflow.
+- [RGB MoCap](https://github.com/toyxyz/toyxyz_RGBMocap) — Reconstruct editable 3D human motion from video with local AI and export it for [performance-driven graphics](workflows/README.md#driving-graphics-with-captured-motion).
 
 ## Source projects and examples
 
