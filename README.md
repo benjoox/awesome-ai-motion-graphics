@@ -42,6 +42,8 @@ The initial resources from [Muhammad Ayan's X post](https://x.com/socialwithaaya
 - [Anatomy](https://github.com/wheresryan22/anatomy) — Claude Code skill for explanatory SVG figures with optional interaction and WebGL. [Meng To's post](https://x.com/MengTo/status/2109182449179836579) shows it applied to an animated visual explainer.
 - [blank-page](https://github.com/StewdioAI/blank-page) — Skill by Stewdio's Blake Shao for Claude Code and Codex that expands a short motion brief into a prompt with visual and motion references, numbered scene beats, and asset links.
 - [motion-skills](https://github.com/iart-ai/motion-skills) — MIT agent skill packs from iArt for kinetic typography, data animation, explainers, vertical short-form video and transparent lower thirds; each pack installs on its own with `npx skills add`.
+- [Make the Film](https://github.com/JamesDimachkie/make-the-film) — Agent skill for turning an open brief into a short code-rendered film by testing a key shot, building a rough cut with synced sound, and checking the final export.
+- [Khan Explainer](https://github.com/haiderfarooq3/khan-explainer) — Claude Code skill by Haider Farooq for drawing whiteboard or blackboard explainers in sync with narration, with local rendering on macOS and Windows.
 
 ## Prompt and reference collections
 
@@ -55,6 +57,8 @@ The initial resources from [Muhammad Ayan's X post](https://x.com/socialwithaaya
 ## Prompt library
 
 Start with the [style prompt library](prompts/README.md) for original, fill-in briefs covering showreels, kinetic typography, UI motion, product launches, explainers, data stories, collage, hand-drawn animation, music videos, and 3D scenes. Each prompt links to a creator example for visual reference.
+
+The [style sheet](prompts/style-sheet.md) helps you choose a look and find a starting prompt or example.
 
 The [single-scene motion brief](prompts/single-scene-motion-brief.md) keeps production direction reusable while the focal action changes between videos.
 
