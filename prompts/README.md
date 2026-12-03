@@ -17,6 +17,10 @@ Original, reusable prompts for code-rendered motion graphics. These are **new te
 | Depth hierarchy | Reveal increasing detail through optical depth and focus | [Depth hierarchy](depth-hierarchy.md) |
 | Single-scene motion brief | One focal change with reusable direction and a variable scene | [Single-scene motion brief](single-scene-motion-brief.md) |
 
+## Style sheet
+
+Use the [style sheet](style-sheet.md) to compare sixteen looks by purpose, visual treatment, and starting reference.
+
 ## Production prompts
 
 | Workflow | Use it for | Prompt |

@@ -24,6 +24,7 @@ For camera footage, use [Recorded footage to a short-form edit](recorded-footage
 - [Movez's motion design studio course](https://x.com/0xMovez/status/2104216919033192746) — References, direction, rendering, springs, sound, critique, and reusable instructions.
 - [twoclipping's UI specification](https://x.com/twoclipping/status/2103273003555402193) — Timed states, interactions, springs, rendering, and a continuous loop.
 - [Pradeep Kapoor's production template](https://x.com/pradeepXkapoor/status/2103177003885273599) — Character-film direction and staged production.
+- [George Kenwright's Argon and Blender example](https://x.com/GeokenAI/status/2110049787072360532) — Kenwright describes using two green-screen stills to build a Blender room and match the camera angles for a shared background.
 - [Six production examples](../showcase/README.md) — Specifications, product data, narrative, sound, and iteration.
 
 ## Renderer choice and verification
