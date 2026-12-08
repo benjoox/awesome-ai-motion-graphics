@@ -43,6 +43,7 @@ The initial resources from [Muhammad Ayan's X post](https://x.com/socialwithaaya
 - [blank-page](https://github.com/StewdioAI/blank-page) — Skill by Stewdio's Blake Shao for Claude Code and Codex that expands a short motion brief into a prompt with visual and motion references, numbered scene beats, and asset links.
 - [livestream-style-video](https://github.com/yuzhang-zhong/livestream-style-video) — Agent Skill by yuzhang-zhong for planning vertical streamer-POV shots and rendering previews with separately composited chat overlays.
 - [motion-skills](https://github.com/iart-ai/motion-skills) — MIT agent skill packs from iArt for kinetic typography, data animation, explainers, vertical short-form video and transparent lower thirds; each pack installs on its own with `npx skills add`.
+- [Giky Catalogue Detail Motion](https://github.com/shisan12323/giky-api-visual-planner/tree/main/skills/giky-catalog-detail-motion) — Plans a detail shot from an approved product still, with restrained camera movement and a cost estimate before billed generation.
 
 ## Prompt and reference collections
 
