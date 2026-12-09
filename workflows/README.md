@@ -19,6 +19,16 @@ Consecutive frames and playback are necessary for motion review. A contact sheet
 
 For camera footage, use [Recorded footage to a short-form edit](recorded-footage.md) and its [prompt template](../prompts/short-form-edit.md). The workflow covers take selection, word-timed cuts, reframing, graphics, captions, and review of the speaker's delivery.
 
+## Driving graphics with captured motion
+
+For a six-second title reveal, record one performer sweeping an arm across the frame. Use a fixed camera and keep the hand visible. Plan a ribbon that follows the wrist during the first three seconds, then hold the title for the remaining three seconds.
+
+1. Reconstruct the take in RGB MoCap, compare the wrist track with the source footage, and export the animated skeleton as FBX or a Blender project if the selected model supports it. [RGB MoCap export guide](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/docs/USER_GUIDE.md#fbx-and-blender)
+2. In Blender, sample the animated wrist at each frame and project it through the composition camera. Save normalized screen coordinates and the frame rate as JSON. Match Blender's camera aspect ratio and frame rate to the composition, and flip the vertical coordinate for the top-left origin. [Blender camera projection API](https://docs.blender.org/api/4.5/bpy_extras.object_utils.html#bpy_extras.object_utils.world_to_camera_view)
+3. In Remotion, line up the first sample with frame zero and read a short window of wrist positions for each frame and draw the ribbon. Time the title to the end of the sweep in the selected take. Review the rendered clip for tracking jumps and title reading time, then save the JSON, render source, and final video. [Remotion frame API](https://www.remotion.dev/docs/use-current-frame)
+
+The main setup targets Windows with a compatible NVIDIA GPU. The experimental Apple Silicon branch documents a GVHMR-to-Blender export test. Check the selected model and body asset terms before using them in a commercial project. [macOS setup and test results](https://github.com/toyxyz/toyxyz_RGBMocap/blob/macos_support/docs/MACOS.md) · [Third-party terms](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/THIRD_PARTY_NOTICES.md)
+
 ## Further reading
 
 - [Movez's motion design studio course](https://x.com/0xMovez/status/2104216919033192746) — References, direction, rendering, springs, sound, critique, and reusable instructions.
