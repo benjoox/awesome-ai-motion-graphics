@@ -92,6 +92,7 @@ The [course reference inventory](showcase/movez-course-references.md) links to e
 
 - [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — Starter kit for hand-painted cartoon animation with p5.js, p5.brush, character assets, and an animation guide.
 - [Shipvideo](https://github.com/diggerhq/shipvideo) — Create a launch video from a URL or prompt using agent-written HTML and a render workflow.
+- [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — CLI and MCP server for editing footage, creating motion graphics, and rendering an editable timeline to MP4 locally.
 
 ## Source projects and examples
 
