@@ -70,6 +70,7 @@ The [published prompt examples](published-prompts/README.md) point to creators' 
 - [Production workflow guide](workflows/README.md) — Connect reference analysis, a director's brief, rendered review, and multi-format delivery.
 - [Storytelling for motion graphics](workflows/storytelling.md) — Turn a viewer takeaway into connected visual beats, a timed animatic, and a clear payoff.
 - [Product Launch Video Storyboard: A Feature Reveal](https://launchry.dev/guides/plan-a-product-launch-storyboard) — Launchry guide with a three-shot before/action/proof exercise and a silent check that the same item's new state is readable.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Recorded footage to a short-form edit](workflows/recorded-footage.md) — Plan speech cuts, select takes, reframe the speaker, and time captions using a text cut list.
 
 ## Audio and sound design tools
