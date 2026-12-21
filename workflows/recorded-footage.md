@@ -22,6 +22,23 @@ If you have previous videos you own, annotate a few examples with timestamps: wh
 
 An illustrative TSV header is `source`, `in_seconds`, `out_seconds`, `shot`, and `label`, separated by tabs. A real renderer must define how those fields map to frames and validate bounds and positive durations. This is a proposed schema, not a recovered file from Lacey's setup.
 
+### Check frame timestamps before using frame numbers
+
+For source clips recorded at variable frame rate, inspect decoded timestamps:
+
+```sh
+ffprobe -v error -select_streams v:0 \
+  -show_entries frame=best_effort_timestamp_time -of json input.mp4
+```
+
+Compare consecutive timestamps. A constant 30 fps sample has gaps near
+0.033 seconds. A mixed-cadence sample can have both 0.033 and 0.067 second
+gaps. In the latter case, keep cut points in source seconds or transcode
+to the delivery frame rate first and rebuild the cut list against that
+file. Deriving source timestamps by dividing frame numbers by an average
+frame rate can move a cut away from the intended word. If the preview
+uses a different frame rate, map captions to the edited timeline again.
+
 ## Review and deliver
 
 Watch and listen to the finished cut, especially word endings, reactions, reframing changes, graphics entrances, and caption boundaries. Check sync near the beginning, middle, and end; matching stream durations alone cannot establish lip sync. Confirm the edit preserves the speaker's meaning and does not combine takes into an unsupported claim.
