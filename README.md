@@ -92,6 +92,7 @@ The [course reference inventory](showcase/movez-course-references.md) links to e
 
 - [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — Starter kit for hand-painted cartoon animation with p5.js, p5.brush, character assets, and an animation guide.
 - [Shipvideo](https://github.com/diggerhq/shipvideo) — Create a launch video from a URL or prompt using agent-written HTML and a render workflow.
+- [NENE Video Claude Motion](https://nene.video/claude-motion) — Browser studio and zero-auth remote MCP endpoint (`https://mcp.nene.video/mcp`) for deterministic 60fps HTML/CSS/JS motion graphics exported as 1080p MP4 or VP9 Alpha WebM.
 
 ## Source projects and examples
 
