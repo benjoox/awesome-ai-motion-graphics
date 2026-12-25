@@ -92,6 +92,7 @@ The [course reference inventory](showcase/movez-course-references.md) links to e
 
 - [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) — Starter kit for hand-painted cartoon animation with p5.js, p5.brush, character assets, and an animation guide.
 - [Shipvideo](https://github.com/diggerhq/shipvideo) — Create a launch video from a URL or prompt using agent-written HTML and a render workflow.
+- [MartLLM](https://martllm.com/docs/mcp) — Hosted MCP server that prices a video before it renders and holds the call to a maximum cost, across 572 video models.
 
 ## Source projects and examples
 
