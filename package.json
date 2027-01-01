@@ -16,10 +16,10 @@
   },
   "devDependencies": {
     "@types/markdown-it": "14.2.0",
-    "@types/node": "26.6.11",
-    "markdown-it": "15.0.3",
+    "@types/node": "26.6.12",
+    "markdown-it": "15.2.2",
     "markdownlint": "0.42.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "pnpm": {
     "overrides": {
